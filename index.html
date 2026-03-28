@@ -5,320 +5,154 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Label Varahi - Official Store</title>
     <style>
-        :root {
-            --price-green: #27ae60;
-            --whatsapp-green: #25d366;
-            --insta-pink: #E1306C;
-            --youtube-red: #FF0000;
-            --sold-out-bg: #f5f5f5;
-            --sold-out-text: #bdc3c7;
-            --soft-gold: #b08d57;
-        }
-
-        body {
-            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            background-color: #fdfcfb;
-            margin: 0;
-            padding: 0;
-            color: #333;
-            line-height: 1.6;
-        }
-
-        header {
-            text-align: center;
-            padding: 60px 20px;
-            background: white;
-            border-bottom: 1px solid #f0f0f0;
-        }
-
-        header h1 {
-            margin: 0;
-            font-weight: 300;
-            letter-spacing: 8px;
-            text-transform: uppercase;
-            font-size: 2.8rem;
-            color: #1a1a1a;
-        }
-
-        .social-links {
-            margin-top: 25px;
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        .social-btn {
-            text-decoration: none;
-            font-weight: 600;
-            padding: 10px 22px;
-            border-radius: 30px;
-            font-size: 0.9rem;
-            transition: all 0.3s;
-        }
-
-        .insta { border: 1.5px solid var(--insta-pink); color: var(--insta-pink); }
-        .insta:hover { background: var(--insta-pink); color: white; }
-        
-        .yt { border: 1.5px solid var(--youtube-red); color: var(--youtube-red); }
-        .yt:hover { background: var(--youtube-red); color: white; }
-
-        .gallery-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 40px;
-            max-width: 1300px;
-            margin: 50px auto;
-            padding: 0 25px;
-        }
-
-        .card {
-            background: white;
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-            display: flex;
-            flex-direction: column;
-            text-align: center;
-            position: relative;
-        }
-
-        .image-wrapper {
-            width: 100%;
-            height: 450px;
-            overflow: hidden;
-        }
-
-        .card img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-        }
-
-        .card:hover img { transform: scale(1.1); }
-
-        .badge {
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            background: #e67e22;
-            color: white;
-            padding: 6px 14px;
-            font-size: 0.75rem;
-            font-weight: bold;
-            border-radius: 4px;
-            z-index: 2;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-
-        .info { padding: 25px; flex-grow: 1; }
-        .item-name { font-size: 1.2rem; font-weight: 600; margin-bottom: 5px; color: #2c3e50; }
-        .price-tag { font-size: 1.6rem; font-weight: 700; color: var(--price-green); margin-bottom: 15px; }
-        
-        .size-list { display: flex; justify-content: center; gap: 8px; margin-bottom: 25px; }
-        .size-box { border: 1px solid #444; padding: 5px 12px; font-size: 0.85rem; border-radius: 4px; font-weight: 600; }
-        .size-box.unavailable { color: var(--sold-out-text); border-color: #eee; background: var(--sold-out-bg); text-decoration: line-through; }
-
-        .whatsapp-btn {
-            display: block;
-            background-color: var(--whatsapp-green);
-            color: white;
-            text-decoration: none;
-            padding: 15px;
-            border-radius: 12px;
-            font-weight: 600;
-            transition: all 0.3s;
-        }
-
-        .whatsapp-btn:hover { background: #1ebe57; transform: translateY(-2px); }
-
-        /* About Us Section */
-        .about-section {
-            max-width: 800px;
-            margin: 80px auto;
-            text-align: center;
-            padding: 0 25px;
-        }
-
-        .about-section h2 {
-            text-transform: uppercase;
-            letter-spacing: 4px;
-            font-weight: 300;
-            color: var(--soft-gold);
-            margin-bottom: 20px;
-        }
-
-        .about-section p {
-            font-size: 1.1rem;
-            color: #666;
-            font-style: italic;
-        }
-
-        footer {
-            text-align: center;
-            padding: 60px 20px;
-            background: white;
-            border-top: 1px solid #eee;
-        }
-
-        @media (max-width: 600px) { 
-            header h1 { font-size: 1.8rem; letter-spacing: 4px; }
-            .gallery-container { grid-template-columns: 1fr; } 
-        }
+        :root { --price-green: #27ae60; --whatsapp-green: #25d366; --insta-pink: #E1306C; --yt-red: #FF0000; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #fdfcfb; margin: 0; padding: 0; text-align: center; }
+        header { padding: 40px; background: white; border-bottom: 1px solid #eee; }
+        h1 { letter-spacing: 5px; text-transform: uppercase; margin: 0; }
+        .social-links { margin-top: 15px; }
+        .social-btn { text-decoration: none; padding: 8px 15px; border-radius: 20px; font-size: 0.8rem; margin: 0 5px; display: inline-block; font-weight: bold; }
+        .insta { border: 1px solid var(--insta-pink); color: var(--insta-pink); }
+        .yt { border: 1px solid var(--yt-red); color: var(--yt-red); }
+        .container { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+        .card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); position: relative; }
+        .card img { width: 100%; height: 400px; object-fit: cover; transition: 0.5s; }
+        .card:hover img { transform: scale(1.05); }
+        .info { padding: 20px; }
+        .price { font-size: 1.5rem; color: var(--price-green); font-weight: bold; margin: 10px 0; }
+        .size-box { border: 1px solid #333; padding: 3px 8px; font-size: 0.8rem; margin: 2px; display: inline-block; border-radius: 3px; }
+        .unavailable { color: #ccc; border-color: #eee; text-decoration: line-through; }
+        .whatsapp-btn { display: block; background: var(--whatsapp-green); color: white; text-decoration: none; padding: 12px; border-radius: 8px; font-weight: bold; margin-top: 15px; }
+        .badge { position: absolute; top: 10px; right: 10px; background: #e67e22; color: white; padding: 5px 10px; font-size: 0.7rem; border-radius: 3px; z-index: 10; }
     </style>
 </head>
 <body>
 
 <header>
     <h1>LABEL VARAHI</h1>
-    <p>Curated Ethnic Sets for the Modern Woman</p>
     <div class="social-links">
-        <a href="https://www.instagram.com/label.varahi" target="_blank" class="social-btn insta">Instagram</a>
-        <a href="https://www.youtube.com/yourcreativetime" target="_blank" class="social-btn yt">YouTube</a>
+        <a href="https://www.instagram.com/label.varahi" class="social-btn insta">Instagram</a>
+        <a href="https://www.youtube.com/yourcreativetime" class="social-btn yt">YouTube</a>
     </div>
 </header>
 
-<div class="gallery-container">
-    
+<div class="container">
     <div class="card">
-        <div class="image-wrapper"><img src="image1.jpg" alt="Terracotta Brown Set"></div>
+        <img src="WhatsApp Image 2026-03-28 at 1.56.20 PM (1).jpeg" alt="Item 1">
         <div class="info">
-            <div class="item-name">Terracotta Brown Set</div>
-            <div class="price-tag">₹1,250</div>
-            <div class="size-list">
-                <span class="size-box">M</span><span class="size-box">L</span><span class="size-box">XL</span><span class="size-box">2XL</span>
+            <div class="price">₹1,250</div>
+            <div class="sizes">
+                <span class="size-box">M</span> <span class="size-box">L</span> <span class="size-box">XL</span> <span class="size-box">2XL</span>
             </div>
-            <a href="https://wa.me/918885795728?text=Hi! I'd like to order: Image 1 Brown Set (₹1250)" class="whatsapp-btn">Order on WhatsApp</a>
+            <a href="https://wa.me/918885795728?text=Interested in Image 1 - ₹1250" class="whatsapp-btn">Order on WhatsApp</a>
         </div>
     </div>
 
     <div class="card">
-        <div class="image-wrapper"><img src="image2.jpg" alt="Dove Grey Set"></div>
+        <img src="WhatsApp Image 2026-03-28 at 1.56.20 PM (2).jpeg" alt="Item 2">
         <div class="info">
-            <div class="item-name">Dove Grey Bird Motif</div>
-            <div class="price-tag">₹1,690</div>
-            <div class="size-list">
-                <span class="size-box unavailable">M</span><span class="size-box unavailable">L</span><span class="size-box">XL</span><span class="size-box unavailable">2XL</span>
+            <div class="price">₹1,690</div>
+            <div class="sizes">
+                <span class="size-box unavailable">M</span> <span class="size-box unavailable">L</span> <span class="size-box">XL</span> <span class="size-box unavailable">2XL</span>
             </div>
-            <a href="https://wa.me/918885795728?text=Hi! I'd like to order: Image 2 Grey Bird Set (₹1690)" class="whatsapp-btn">Order on WhatsApp</a>
+            <a href="https://wa.me/918885795728?text=Interested in Image 2 - ₹1690" class="whatsapp-btn">Order on WhatsApp</a>
         </div>
     </div>
 
     <div class="card">
-        <div class="image-wrapper"><img src="image3.jpg" alt="Lime Green Set"></div>
+        <img src="WhatsApp Image 2026-03-28 at 1.56.20 PM (3).jpeg" alt="Item 3">
         <div class="info">
-            <div class="item-name">Lime Green Floral</div>
-            <div class="price-tag">₹1,550</div>
-            <div class="size-list">
-                <span class="size-box">M</span><span class="size-box unavailable">L</span><span class="size-box">XL</span><span class="size-box unavailable">2XL</span>
+            <div class="price">₹1,550</div>
+            <div class="sizes">
+                <span class="size-box">M</span> <span class="size-box unavailable">L</span> <span class="size-box">XL</span> <span class="size-box unavailable">2XL</span>
             </div>
-            <a href="https://wa.me/918885795728?text=Hi! I'd like to order: Image 3 Lime Green Set (₹1550)" class="whatsapp-btn">Order on WhatsApp</a>
+            <a href="https://wa.me/918885795728?text=Interested in Image 3 - ₹1550" class="whatsapp-btn">Order on WhatsApp</a>
         </div>
     </div>
 
     <div class="card">
-        <div class="badge">Limited Stock</div>
-        <div class="image-wrapper"><img src="image4.jpg" alt="Magenta Set"></div>
+        <div class="badge">Limited</div>
+        <img src="WhatsApp Image 2026-03-28 at 1.56.20 PM (4).jpeg" alt="Item 4">
         <div class="info">
-            <div class="item-name">Royal Magenta Set</div>
-            <div class="price-tag">₹1,599</div>
-            <div class="size-list">
-                <span class="size-box">M</span><span class="size-box unavailable">L</span><span class="size-box unavailable">XL</span><span class="size-box unavailable">2XL</span>
+            <div class="price">₹1,599</div>
+            <div class="sizes">
+                <span class="size-box">M</span> <span class="size-box unavailable">L</span> <span class="size-box unavailable">XL</span> <span class="size-box unavailable">2XL</span>
             </div>
-            <a href="https://wa.me/918885795728?text=Hi! I'd like to order: Image 4 Magenta Set (₹1599)" class="whatsapp-btn">Order on WhatsApp</a>
+            <a href="https://wa.me/918885795728?text=Interested in Image 4 - ₹1599" class="whatsapp-btn">Order on WhatsApp</a>
         </div>
     </div>
 
     <div class="card">
-        <div class="image-wrapper"><img src="image5.jpg" alt="Purple Set"></div>
+        <img src="WhatsApp Image 2026-03-28 at 1.56.20 PM (5).jpeg" alt="Item 5">
         <div class="info">
-            <div class="item-name">Deep Purple Print</div>
-            <div class="price-tag">₹1,250</div>
-            <div class="size-list">
-                <span class="size-box unavailable">M</span><span class="size-box">L</span><span class="size-box">XL</span><span class="size-box">2XL</span>
+            <div class="price">₹1,250</div>
+            <div class="sizes">
+                <span class="size-box unavailable">M</span> <span class="size-box">L</span> <span class="size-box">XL</span> <span class="size-box">2XL</span>
             </div>
-            <a href="https://wa.me/918885795728?text=Hi! I'd like to order: Image 5 Purple Set (₹1250)" class="whatsapp-btn">Order on WhatsApp</a>
+            <a href="https://wa.me/918885795728?text=Interested in Image 5 - ₹1250" class="whatsapp-btn">Order on WhatsApp</a>
         </div>
     </div>
 
     <div class="card">
-        <div class="image-wrapper"><img src="image6.jpg" alt="Rust Set"></div>
+        <img src="WhatsApp Image 2026-03-28 at 1.56.20 PM (6).jpeg" alt="Item 6">
         <div class="info">
-            <div class="item-name">Rust Orange Geometric</div>
-            <div class="price-tag">₹1,350</div>
-            <div class="size-list">
-                <span class="size-box unavailable">M</span><span class="size-box">L</span><span class="size-box">XL</span><span class="size-box">2XL</span>
+            <div class="price">₹1,350</div>
+            <div class="sizes">
+                <span class="size-box unavailable">M</span> <span class="size-box">L</span> <span class="size-box">XL</span> <span class="size-box">2XL</span>
             </div>
-            <a href="https://wa.me/918885795728?text=Hi! I'd like to order: Image 6 Rust Set (₹1350)" class="whatsapp-btn">Order on WhatsApp</a>
+            <a href="https://wa.me/918885795728?text=Interested in Image 6 - ₹1350" class="whatsapp-btn">Order on WhatsApp</a>
         </div>
     </div>
 
     <div class="card">
-        <div class="image-wrapper"><img src="image7.jpg" alt="Ash Grey Set"></div>
+        <img src="WhatsApp Image 2026-03-28 at 1.56.20 PM (7).jpeg" alt="Item 7">
         <div class="info">
-            <div class="item-name">Ash Grey Delicate</div>
-            <div class="price-tag">₹1,650</div>
-            <div class="size-list">
-                <span class="size-box">M</span><span class="size-box">L</span><span class="size-box">XL</span><span class="size-box">2XL</span>
+            <div class="price">₹1,650</div>
+            <div class="sizes">
+                <span class="size-box">M</span> <span class="size-box">L</span> <span class="size-box">XL</span> <span class="size-box">2XL</span>
             </div>
-            <a href="https://wa.me/918885795728?text=Hi! I'd like to order: Image 7 Ash Grey Set (₹1650)" class="whatsapp-btn">Order on WhatsApp</a>
+            <a href="https://wa.me/918885795728?text=Interested in Image 7 - ₹1650" class="whatsapp-btn">Order on WhatsApp</a>
         </div>
     </div>
 
     <div class="card">
-        <div class="badge">Exclusive Size</div>
-        <div class="image-wrapper"><img src="image8.jpg" alt="Midnight Floral Set"></div>
+        <div class="badge">Exclusive</div>
+        <img src="WhatsApp Image 2026-03-28 at 1.56.20 PM (8).jpeg" alt="Item 8">
         <div class="info">
-            <div class="item-name">Midnight Floral Print</div>
-            <div class="price-tag">₹950</div>
-            <div class="size-list">
-                <span class="size-box unavailable">M</span><span class="size-box unavailable">L</span><span class="size-box unavailable">XL</span><span class="size-box unavailable">2XL</span><span class="size-box">3XL</span>
+            <div class="price">₹950</div>
+            <div class="sizes">
+                <span class="size-box unavailable">M</span> <span class="size-box unavailable">L</span> <span class="size-box unavailable">XL</span> <span class="size-box unavailable">2XL</span> <span class="size-box">3XL</span>
             </div>
-            <a href="https://wa.me/918885795728?text=Hi! I'd like to order: Image 8 Black Floral Set (₹950)" class="whatsapp-btn">Order on WhatsApp</a>
+            <a href="https://wa.me/918885795728?text=Interested in Image 8 - ₹950" class="whatsapp-btn">Order on WhatsApp</a>
         </div>
     </div>
 
     <div class="card">
         <div class="badge">Last Piece</div>
-        <div class="image-wrapper"><img src="image9.jpg" alt="Teal Set"></div>
+        <img src="WhatsApp Image 2026-03-28 at 1.56.20 PM (9).jpeg" alt="Item 9">
         <div class="info">
-            <div class="item-name">Ocean Teal Luxe</div>
-            <div class="price-tag">₹1,250</div>
-            <div class="size-list">
-                <span class="size-box unavailable">M</span><span class="size-box unavailable">L</span><span class="size-box">XL</span><span class="size-box unavailable">2XL</span>
+            <div class="price">₹1,250</div>
+            <div class="sizes">
+                <span class="size-box unavailable">M</span> <span class="size-box unavailable">L</span> <span class="size-box">XL</span> <span class="size-box unavailable">2XL</span>
             </div>
-            <a href="https://wa.me/918885795728?text=Hi! I'd like to order: Image 9 Teal Set (₹1250)" class="whatsapp-btn">Order on WhatsApp</a>
+            <a href="https://wa.me/918885795728?text=Interested in Image 9 - ₹1250" class="whatsapp-btn">Order on WhatsApp</a>
         </div>
     </div>
 
     <div class="card">
         <div class="badge">Last Piece</div>
-        <div class="image-wrapper"><img src="image10.jpg" alt="Olive Set"></div>
+        <img src="WhatsApp Image 2026-03-28 at 1.56.20 PM.jpeg" alt="Item 10">
         <div class="info">
-            <div class="item-name">Olive Garden Set</div>
-            <div class="price-tag">₹1,250</div>
-            <div class="size-list">
-                <span class="size-box unavailable">M</span><span class="size-box">L</span><span class="size-box unavailable">XL</span><span class="size-box unavailable">2XL</span>
+            <div class="price">₹1,250</div>
+            <div class="sizes">
+                <span class="size-box unavailable">M</span> <span class="size-box">L</span> <span class="size-box unavailable">XL</span> <span class="size-box unavailable">2XL</span>
             </div>
-            <a href="https://wa.me/918885795728?text=Hi! I'd like to order: Image 10 Olive Set (₹1250)" class="whatsapp-btn">Order on WhatsApp</a>
+            <a href="https://wa.me/918885795728?text=Interested in Image 10 - ₹1250" class="whatsapp-btn">Order on WhatsApp</a>
         </div>
     </div>
-
 </div>
 
-<section class="about-section">
-    <h2>Our Story</h2>
-    <p>Welcome to <strong>Label Varahi</strong>. We believe that ethnic wear is more than just clothing; it is a celebration of heritage and grace. Each of our suit sets is handpicked to ensure the perfect blend of traditional craftsmanship and contemporary style. Thank you for choosing us to be a part of your journey.</p>
-</section>
-
-<footer>
-    <p><strong>LABEL VARAHI</strong></p>
-    <div class="social-links">
-        <a href="https://www.instagram.com/label.varahi" class="footer-link">Instagram</a> | 
-        <a href="https://www.youtube.com/yourcreativetime" class="footer-link">YouTube</a>
-    </div>
-    <p style="font-size: 0.8rem; color: #999; margin-top: 25px;">&copy; 2026 Label Varahi. All Rights Reserved.</p>
+<footer style="padding: 40px; color: #999; font-size: 0.8rem;">
+    &copy; 2026 Label Varahi
 </footer>
 
 </body>
